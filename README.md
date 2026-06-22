@@ -1,2 +1,4 @@
 # Eshu.pal
-hey, this is my first repository &lt;bs>  Author Eshu pal
+Hey, this is my first repository 
+<bs>  
+Author Eshu pal
